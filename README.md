@@ -99,8 +99,8 @@ weight_decay 0.01, fp16, потолок 3 эпохи + ранняя остано
 - **Датасет:** [Football Events на Kaggle](https://www.kaggle.com/datasets/secareanualin/football-events).
   В проекте используется очищенная версия `events_cleaned.csv` (колонки
   `id_odsp, sort_order, text, event_team, opponent`, удалены пустые `text`).
-- **Дообученная модель:** опубликована на Hugging Face Hub -
-  `Mook21/gpt2-medium-football-commentary` *(ссылку подставлю после публикации)*.
+- **Дообученная модель:** [Mook21/gpt2-medium-football-commentary](https://huggingface.co/Mook21/gpt2-medium-football-commentary)
+  на Hugging Face Hub.
 
 Быстрая загрузка модели:
 
