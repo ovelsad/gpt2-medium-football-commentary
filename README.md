@@ -136,6 +136,9 @@ print(tok.decode(out[0], skip_special_tokens=True))
 Python 3.12, PyTorch 2.10 (CUDA), Transformers 5.0, Datasets 4.8, NLTK 3.9.
 Обучение и оценка - Kaggle (GPU Tesla T4).
 
-## Автор
+---
 
-Олег Садыхов.
+## Author
+
+**Oleg Sadykhov** - M.Sc. student, Faculty of AI Technologies (AI in Industry track), ITMO University, Saint Petersburg, Russia
+[ovelsad23@gmail.com](mailto:ovelsad23@gmail.com) · [github.com/ovelsad](https://github.com/ovelsad)
